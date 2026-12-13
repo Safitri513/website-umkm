@@ -19,6 +19,15 @@
     "description": "Donat empuk dengan cita rasa kentang yang gurih dan khas."
   },
   {
+  "id": "donat-cokelat",
+  "name": "Donat Coklat",
+  "category": "Coklat",
+  "price": 13000,
+  "stock": 8,
+  "featured": false,
+  "description": "Donat lembut dengan topping cokelat yang manis dan lezat."
+  },
+  {
     "id": "paket-donat-mix",
     "name": "Paket Donat Mix",
     "category": "Paket Mix",

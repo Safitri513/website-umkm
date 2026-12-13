@@ -1,11 +1,19 @@
-
 <!doctype html>
 <html lang="id">
     <head>
+        <!-- Mengatur karakter agar teks dan simbol dapat ditampilkan dengan benar -->
         <meta charset="utf-8" />
+
+        <!-- Mengatur tampilan halaman agar menyesuaikan ukuran layar perangkat -->
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!-- Menentukan judul halaman yang ditampilkan pada tab browser -->
         <title>Galeri Donat Manis - Website UMKM</title>
+
+        <!-- Menghubungkan halaman dengan file CSS untuk mengatur desain dan tata letak -->
         <link rel="stylesheet" href="css/style.css" />
+
+        <!-- Memanggil JavaScript untuk menjalankan fungsi utama website -->
         <script src="js/app.js" defer></script>
     </head>
 
@@ -13,54 +21,75 @@
         <!-- Link untuk melewati navigasi dan langsung menuju konten -->
         <a class="skip-link" href="#konten">Lewati ke konten utama</a>
 
-        <!-- Header dan navigasi website -->
+        <!-- HEADER: Menampilkan identitas website dan menu navigasi -->
         <header class="site-header">
             <nav class="nav" aria-label="Navigasi utama">
+
+                <!-- Menampilkan nama atau identitas website -->
                 <a class="brand" href="index.html">Donat Manis</a>
+
+                <!-- Daftar menu untuk berpindah antarhalaman website -->
                 <ul>
                     <li><a href="index.html">Beranda</a></li>
                     <li><a href="tentang.html">Tentang Kami</a></li>
                     <li><a href="produk.html">Produk</a></li>
+
+                    <!-- Menandai halaman Galeri sebagai halaman yang sedang dibuka -->
                     <li><a aria-current="page" href="galeri.html">Galeri</a></li>
-                <li><a href="kontak.html">Kontak</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
                 </ul>
             </nav>        
         </header>
 
-        <!-- Konten utama halaman Galeri -->
+        <!-- KONTEN UTAMA: Menampung seluruh informasi dan media pada halaman Galeri -->
         <main id="konten" class="page">
+
+            <!-- JUDUL HALAMAN: Menampilkan judul utama halaman Galeri -->
             <h1>Galeri Donat Manis</h1>
+
+            <!-- BAGIAN MEDIA USAHA: Menampilkan kumpulan foto produk dan usaha Donat Manis -->
             <section aria-labelledby="media-title">
                 <h2 id="media-title">Media Usaha</h2>
+
+                <!-- GALERI FOTO: Mengatur kumpulan gambar dalam tata letak galeri -->
                 <div class="gallery-grid">
+
+                    <!-- FOTO 1: Menampilkan gambar etalase Donat Manis -->
                     <figure class="media-card">
                         <img src="assets/images/gambar1.png" width="640" height="360" loading="lazy"
                             alt="Etalase Donat Manis berisi berbagai pilihan donat"/>
+                        <!-- Keterangan gambar etalase Donat Manis -->
                         <figcaption>
                             Etalase Donat Manis menampilkan berbagai pilihan
                             donat yang tersedia untuk pelanggan.
                         </figcaption>
                     </figure>
 
+                    <!-- FOTO 2: Menampilkan gambar produk donat original -->
                     <figure class="media-card">
                         <img src="assets/images/gambar3.png" width="640" height="360" loading="lazy"
                             alt="Donat original Donat Manis"/>
+                        <!-- Keterangan gambar donat original -->
                         <figcaption>
                             Pilihan donat original Donat klasik dengan rasa sederhana yang tetap lezat.
                         </figcaption>
                     </figure>
 
+                    <!-- FOTO 3: Menampilkan gambar produk donat kentang -->
                     <figure class="media-card">
                         <img src="assets/images/gambar4.png" width="640" height="360" loading="lazy"
                             alt="Donat Kentang Donat Manis" />
+                        <!-- Keterangan gambar donat kentang -->
                         <figcaption>
                              Pilihan Donat Kentang Lembut, empuk, dan memiliki cita rasa kentang yang khas.
                         </figcaption>
                     </figure>
 
+                    <!-- FOTO 4: Menampilkan gambar berbagai varian rasa dan topping donat -->
                     <figure class="media-card">
                         <img src="assets/images/gambar2.png" width="640" height="360" loading="lazy"
                             alt="Berbagai varian rasa dan topping donat Donat Manis" />
+                        <!-- Keterangan gambar berbagai varian donat -->
                         <figcaption>
                             Berbagai pilihan rasa dan topping donat yang
                             tersedia di Donat Manis.
@@ -69,11 +98,18 @@
                 </div>
             </section>
 
+            <!-- BAGIAN AUDIO: Menampilkan media audio sebagai nada penanda kedai -->
             <!-- Bagian audio -->
             <section aria-labelledby="audio-title">
+
+                <!-- Judul bagian audio -->
                 <h2 id="audio-title">Nada Penanda Kedai</h2>
+
+                <!-- Penjelasan audio yang ditampilkan kepada pengunjung -->
                 <p id="audio-note"> Dengarkan nada penanda khas Donat Manis
                      sambil melihat berbagai pilihan donat kami.</p>
+
+                <!-- Pemutar audio: Memungkinkan pengunjung memutar dan mengatur audio -->
                 <!-- Pemutar audio -->
                 <audio
                     controls
@@ -83,6 +119,8 @@
                 </audio>
             </section>
         </main>
+
+        <!-- FOOTER: Menampilkan informasi hak cipta dan keterangan data website -->
         <!-- Footer website -->
         <footer class="site-footer">
             <p> &copy; 2026 Donat Manis. Data pada halaman ini bersifat dummy.</p>

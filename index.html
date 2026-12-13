@@ -1,16 +1,34 @@
+
 <!doctype html>
 <html lang="id">
   <head>
+    <!-- Mengatur karakter agar mendukung berbagai jenis tulisan -->
     <meta charset="utf-8" />
+
+    <!-- Membuat tampilan menyesuaikan ukuran layar perangkat -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Judul halaman pada tab browser -->
     <title>Donat Manis - Website UMKM</title>
+
+    <!-- Menghubungkan file CSS utama -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+
+  <!-- Class halaman-beranda digunakan untuk mengatur CSS khusus Beranda -->
+  <body class="halaman-beranda">
+
+    <!-- Link untuk membantu pengguna langsung menuju konten utama -->
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <!-- Bagian header dan navigasi website -->
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
+
+        <!-- Nama atau identitas website -->
         <a class="brand" href="index.html">Donat Manis</a>
+
+        <!-- Menu navigasi antarhalaman -->
         <ul>
           <li><a aria-current="page" href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
@@ -21,55 +39,112 @@
       </nav>
     </header>
 
+    <!-- Konten utama halaman Beranda -->
     <main id="konten" class="page">
 
-      <section class="hero" aria-labelledby="hero-title">
+      <!-- Bagian hero berisi pengenalan UMKM dan gambar utama -->
+      <section class="hero" aria-labelledby="hero-title">       
         <div class="hero-content">
-          <p class="eyebrow">UMKM Pekalongan</p>
+          <!-- Identitas UMKM -->
+          <p class="eyebrow">UMKM PEKALONGAN</p>
+
+          <!-- Judul utama -->
           <h1 id="hero-title">Donat Manis</h1>
-          <p>Donat lezat dengan berbagai rasa untuk menemani hari kamu.</p>
+
+          <!-- Slogan dan deskripsi -->
+          <h2 class="hero-tagline">
+            Manisnya Setiap Gigitan, Istimewa di Setiap Momen.
+          </h2>
+
+          <p>
+            Nikmati kelezatan donat dengan beragam pilihan rasa
+            dan topping yang dibuat untuk menemani hari-harimu.
+          </p>
+
+          <!-- Tombol untuk menampilkan informasi promo -->
           <div class="hero-actions">
-            <button id="promoButton" type="button">Lihat promo donat hari ini</button>
+            <button id="promoButton" type="button">
+              Lihat promo donat hari ini
+            </button>
           </div>
         </div>
-        <img class="hero-image" src="assets/images/gambar5.png" alt="Berbagai varian rasa dan topping donat Donat Manis" />
+
+        <!-- Gambar utama Beranda -->
+        <img
+          class="hero-image"
+          src="assets/images/gambar5.png"
+          alt="Berbagai varian rasa dan topping donat Donat Manis"
+        />
       </section>
 
+      <!-- Bagian produk unggulan -->
       <section class="products" aria-label="Produk unggulan">
+
         <article class="product-card">
           <h2>Menu Donat</h2>
+
+          <!-- Daftar produk donat -->
           <div class="product-list">
+
+            <!-- Produk donat original -->
             <article class="product-card">
-              <img src="assets/images/donat-original.png"  width="640" height="360" alt="Donat Original" />
+              <img
+                src="assets/images/donat-original.png"
+                width="640"
+                height="360"
+                alt="Donat Original"
+              />
+
               <h3>Donat Original</h3>
               <p>Donat dengan rasa Original yang lezat.</p>
               <p class="price">Rp10.000</p>
             </article>
 
+            <!-- Produk donat kentang -->
             <article class="product-card">
-              <img src="assets/images/donat-kentang.png"  width="640" height="360" alt="Donat Kentang" />
+              <img
+                src="assets/images/donat-kentang.png"
+                width="640"
+                height="360"
+                alt="Donat Kentang"
+              />
+
               <h3>Donat Kentang</h3>
               <p>Donat dengan perpaduan kentang yang gurih.</p>
               <p class="price">Rp12.000</p>
             </article>
+
           </div>
         </article>
       </section>
 
+      <!-- Bagian informasi kontak singkat -->
       <section id="profil" class="contact" aria-labelledby="kontak-title">
+
         <h2 id="kontak-title">Kontak Singkat</h2>
+
         <p>Jam Buka : 08.00 - 20.00</p>
-        <p>Lokasi   : Jl. Raya Pekalongan , Wonopringgo</p>
-        <p>WhatsApp :
+
+        <p>Lokasi : Jl. Raya Pekalongan, Wonopringgo</p>
+
+        <p>
+          WhatsApp :
           <a href="https://wa.me/6287745262053">
-            Hubungi Donat Manis melalui WhatsApp </a>
+            Hubungi Donat Manis melalui WhatsApp
+          </a>
         </p>
+
       </section>
     </main>
+
+    <!-- Bagian footer atau informasi penutup website -->
     <footer class="site-footer">
       <p>&copy; 2026 Donat Manis. Data pada halaman ini bersifat dummy.</p>
     </footer>
+
+    <!-- Menghubungkan file JavaScript -->
     <script src="js/app.js" defer></script>
     <script src="js/script.js"></script>
+
   </body>
 </html>

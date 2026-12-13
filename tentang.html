@@ -1,56 +1,113 @@
+
 <!doctype html>
 <html lang="id">
   <head>
+    <!-- Mengatur karakter dan tampilan responsif -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Judul halaman -->
     <title>Tentang Donat Manis - Website UMKM</title>
+
+    <!-- Menghubungkan CSS utama -->
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Menghubungkan JavaScript -->
     <script src="js/app.js" defer></script>
   </head>
-  <body>
+
+  <body class="halaman-tentang">
+
+    <!-- Link untuk menuju konten utama -->
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <!-- Header dan navigasi -->
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
+
         <a class="brand" href="index.html">Donat Manis</a>
+
         <ul>
           <li><a href="index.html">Beranda</a></li>
-          <li><a aria-current="page" 
-            href="tentang.html">Tentang Kami</a></li>
+          <li>
+            <a aria-current="page" href="tentang.html">Tentang Kami</a>
+          </li>
           <li><a href="produk.html">Produk</a></li>
           <li><a href="galeri.html">Galeri</a></li>
           <li><a href="kontak.html">Kontak</a></li>
         </ul>
       </nav>
     </header>
+
+    <!-- Konten utama halaman Tentang Kami -->
     <main id="konten" class="page">
-      <section class="tentang-card" aria-labelledby="tentang-title"> 
-        <div class="tentang-text"> 
-          <p class="eyebrow">Cerita Usaha</p> 
-          <h1 id="tentang-title">Tentang Donat Manis</h1> 
-          <p> Donat Manis merupakan UMKM di bidang makanan ringan, khususnya donat. 
-              Usaha ini berawal dari keinginan untuk membuat donat yang enak, lembut, 
-              dan dapat dinikmati oleh berbagai kalangan. </p> 
-          <p> Donat Manis dikembangkan dari usaha rumahan dengan mencoba berbagai resep
-              dan pilihan rasa. Seiring berjalannya waktu, Donat Manis mulai menawarkan 
-              beberapa varian, seperti donat original dan donat kentang, dengan topping 
-              yang menarik dan sesuai dengan selera pelanggan. </p> 
-        </div> 
-        
-        <div class="tentang-image"> 
-          <img src="assets/images/gambartentang.jpg" width="640" height="360" loading="lazy" alt="Berbagai pilihan donat Donat Manis" /> 
-        </div> 
+
+      <!-- Bagian cerita usaha -->
+      <section class="tentang-card" aria-labelledby="tentang-title">
+
+        <!-- Bagian teks dan penjelasan usaha -->
+        <div class="tentang-text">
+
+          <p class="eyebrow">Cerita Usaha</p>
+
+          <h1 id="tentang-title">Tentang Donat Manis</h1>
+
+          <p>
+            Donat Manis merupakan UMKM di bidang makanan ringan,
+            khususnya donat. Usaha ini berawal dari keinginan untuk
+            membuat donat yang enak, lembut, dan dapat dinikmati
+            oleh berbagai kalangan.
+          </p>
+
+          <p>
+            Donat Manis dikembangkan dari usaha rumahan dengan
+            mencoba berbagai resep dan pilihan rasa. Seiring
+            berjalannya waktu, Donat Manis mulai menawarkan
+            beberapa varian, seperti donat original dan donat
+            kentang, dengan topping yang menarik dan sesuai
+            dengan selera pelanggan.
+          </p>
+
+          <!-- Paragraf tambahan dapat ditambahkan di sini -->
+        </div>
+
+        <!-- Bagian gambar usaha -->
+        <div class="tentang-image">
+          <img
+            src="assets/images/gambartentang.jpg"
+            width="640"
+            height="360"
+            loading="lazy"
+            alt="Berbagai pilihan donat Donat Manis"
+          />
+        </div>
+
       </section>
+
+      <!-- Bagian keunggulan usaha -->
       <section class="keunggulan" aria-labelledby="nilai-title">
-        <h2 id="nilai-title">Keunggulan Donat Manis </h2>
+
+        <h2 id="nilai-title">Keunggulan Donat Manis</h2>
+
         <ul>
           <li>Menggunakan bahan lokal dan berkualitas.</li>
-          <li>Menyediakan berbagai pilihan rasa dan toping yang disukai pelanggan.</li>
-          <li>Memberikan pelayanan yang ramah dan terbaik untuk semua pelanggan.</li>
+          <li>
+            Menyediakan berbagai pilihan rasa dan topping
+            yang disukai pelanggan.
+          </li>
+          <li>
+            Memberikan pelayanan yang ramah dan terbaik
+            untuk semua pelanggan.
+          </li>
         </ul>
+
       </section>
     </main>
+
+    <!-- Footer website -->
     <footer class="site-footer">
       <p>&copy; 2026 Donat Manis. Data pada halaman ini bersifat dummy.</p>
     </footer>
+
   </body>
 </html>
